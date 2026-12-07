@@ -8,7 +8,7 @@ const {
 } = require("../app");
 
 test("Addition returns the correct result", () => {
-  assert.equal(addNumbers(2, 3), 6);
+  assert.equal(addNumbers(2, 3), 5);
 });
 
 test("Subtraction returns the correct result", () => {
